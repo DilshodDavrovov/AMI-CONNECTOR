@@ -6,6 +6,8 @@ const cors              = require('cors')
 const fetch             = require('node-fetch')
 
 
+// dfdf
+
 const asterisk_server_ip = '192.168.90.171' 
 const c1_server_ip = '192.168.1.89'
 
